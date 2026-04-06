@@ -1,0 +1,7 @@
+1) select * from clientes where clientes.
+2) select pr.nombre from productos pr where pr.precio > (select avg(pr.precio) from productos pr)
+3) select clientes.nombre from clientes where(select compras.id from compras join productos on compras.productos = productos.id) = 5
+4) select pro.nombre from provincias pro where pro.poblacion > (select avg(pro2.poblacion) from provincias pro2)
+5) select * from productos where productos.precio = (select pr.precio from productos pr where pr.descripcion='Birome azul')
+6) select nombre from ciudades where provincia = (select id from provincias where nombre='Buenos aires')
+7) select * from clientes where not in (select cliente from compras)
