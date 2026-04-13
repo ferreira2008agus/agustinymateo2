@@ -7,3 +7,8 @@
 7) select * from clientes where id not in (select cliente from compras)
 8) select * from clientes where apellido in (select apellido from clientes group by apellido order by count (apellido) desc LIMIT 1)
 9) select * from clientes where localidad = (select localidad from clientes where nombre = "Juan Perez" )
+10) select * from productos where precio < (select avg(precio) from productos)
+11) select * from ciudades where poblacion > (select poblacion from ciudades where nombre = 'Rosario')
+12) select * from clientes where id in (select cliente from compras)
+13) select * from productos where id not in (select producto from compras)
+14) select * from porvincias where region = 'Pampa'
